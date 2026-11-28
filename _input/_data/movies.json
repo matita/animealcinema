@@ -5796,6 +5796,42 @@
     ]
   },
   {
+    "title": "Drifting Home",
+    "slug": "drifting-home",
+    "lastSourceDate": "2026-11-28T09:04:01.000Z",
+    "theaterReleaseDate": "2026-12-01",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://popcorntv.it/anime-manga/netflix-home-of-anime-arriva-in-italia-dal-1-dicembre-2026/",
+        "title": "Netflix Home of Anime arriva in Italia dal 1° dicembre 2026",
+        "description": "Netflix si prepara a lanciare anche in Italia Home of Anime, uno spazio dedicato esclusivamente all’animazione giapponese. La nuova area sarà disponibile dal 1° dicembre 2026 in oltre 190 Paesi e territori,...",
+        "publishedDate": "2026-11-28T09:04:01.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/7id7oE3gqZuO0piWN20Ev7V90wl.jpg",
+      "genre_ids": [
+        16,
+        14,
+        12
+      ],
+      "id": 877957,
+      "title": "La casa tra le onde",
+      "original_language": "ja",
+      "original_title": "雨を告げる漂流団地",
+      "overview": "I giovani Kosuke e Natsume sono amici d'infanzia. Durante le vacanze estive, mentre giocano nel palazzo dove sono cresciuti e che è destinato alla demolizione, si ritrovano coinvolti in uno strano fenomeno. Intorno a loro non vedono altro che mare aperto. Riusciranno Kosuke e i suoi amici a tornare nel loro mondo? Un viaggio all'insegna degli addii è appena iniziato.",
+      "popularity": 3.8451,
+      "poster_path": "/lR41VbpGQ6r0XsmuT5GrMwZblqw.jpg",
+      "release_date": "2022-09-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.377,
+      "vote_count": 369
+    }
+  },
+  {
     "title": "Blue Giant",
     "slug": "blue-giant",
     "lastSourceDate": "2025-02-22T10:00:00.000Z",
