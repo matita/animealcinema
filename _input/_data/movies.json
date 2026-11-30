@@ -9755,6 +9755,48 @@
     ]
   },
   {
+    "title": "Golden Kamuy",
+    "slug": "golden-kamuy",
+    "lastSourceDate": "2026-11-30T14:00:00.000Z",
+    "theaterReleaseDate": "2026-01-01",
+    "alternativeTitles": [
+      "L’attacco alla prigione di Abashiri"
+    ],
+    "sources": [
+      {
+        "url": "https://anime.icrewplay.com/golden-kamuy-live-action-ordine/",
+        "title": "Golden Kamuy live action: ordine di visione di film e serie",
+        "description": "Per guardare Golden Kamuy live action nell’ordine corretto, inizia dal film del 2024, prosegui con i nove episodi di La caccia ai prigionieri di Hokkaido e guarda L’attacco alla prigione di Abashiri. Il...",
+        "publishedDate": "2026-11-30T14:00:00.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/eeiZikJBrnx5H5AQOaTD9Lt6DU3.jpg",
+      "genre_ids": [
+        28,
+        18,
+        36,
+        12
+      ],
+      "id": 1397201,
+      "title": "Golden Kamui - L’attacco alla prigione di Abashiri",
+      "original_language": "ja",
+      "original_title": "ゴールデンカムイ 網走監獄襲撃編",
+      "overview": "Mentre ogni gruppo persegue la propria missione, infuria una feroce battaglia per contendersi i prigionieri tatuati. Chi è amico e chi è nemico? Lo scontro li conduce tutti alla prigione di Abashiri, dove è rinchiuso Noppera-bo, l'uomo che custodisce tutte le risposte...",
+      "popularity": 4.001,
+      "poster_path": "/836hM2OzkTOY8Vrv152ZczW1oj7.jpg",
+      "release_date": "2026-03-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.4,
+      "vote_count": 41
+    },
+    "aliases": [
+      "lattacco-alla-prigione-di-abashiri"
+    ]
+  },
+  {
     "title": "Exit 8",
     "slug": "exit-8",
     "lastSourceDate": "2026-11-25T12:00:00.000Z",
