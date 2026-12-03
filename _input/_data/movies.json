@@ -402,6 +402,22 @@
     ]
   },
   {
+    "title": "Blue Lock live action",
+    "slug": "blue-lock-live-action",
+    "lastSourceDate": "2026-12-03T08:10:00.000Z",
+    "theaterReleaseDate": "2027-01-11",
+    "theaterEndDate": "2027-01-13",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://cinema.icrewplay.com/blue-lock-live-action-episode-nagi-differenze/",
+        "title": "Blue Lock live action: differenze con Episode Nagi",
+        "description": "Il film live action di Blue Lock e Blue Lock – Episode Nagi non sono lo stesso film. Il primo è un adattamento con attori reali, uscito in Giappone il 7 agosto 2026 e destinato anche ai cinema italiani con...",
+        "publishedDate": "2026-12-03T08:10:00.000Z"
+      }
+    ]
+  },
+  {
     "title": "Metropolis",
     "slug": "metropolis",
     "lastSourceDate": "2099-03-31T00:00:00.000Z",
@@ -10906,9 +10922,11 @@
   {
     "title": "Blue Lock",
     "slug": "blue-lock",
-    "lastSourceDate": "2026-10-23T09:34:22.000Z",
+    "lastSourceDate": "2026-12-03T08:10:00.000Z",
     "theaterReleaseDate": "2026-10-30",
-    "alternativeTitles": [],
+    "alternativeTitles": [
+      "Blue Lock - Episode Nagi"
+    ],
     "sources": [
       {
         "url": "https://www.bestmovie.it/news/il-lucca-comics-games-ha-unenorme-sorpresa-per-i-fan-degli-anime-arriva-uno-dei-film-piu-attesi-dellanno/979252/",
@@ -10927,6 +10945,12 @@
         "title": "Blue Lock diventa un film live action: l'anteprima italiana è fissata a Lucca Comics & Games 2026!",
         "description": "Uno dei manga sportivi più popolari degli ultimi anni è pronto a conquistare anche il grande schermo italiano. Blue Lock, la celebre opera scritta da Muneyuki Kaneshiro e illustrata da Yusuke Nomura, arriverà...",
         "publishedDate": "2026-10-23T09:34:22.000Z"
+      },
+      {
+        "url": "https://cinema.icrewplay.com/blue-lock-live-action-episode-nagi-differenze/",
+        "title": "Blue Lock live action: differenze con Episode Nagi",
+        "description": "Il film live action di Blue Lock e Blue Lock – Episode Nagi non sono lo stesso film. Il primo è un adattamento con attori reali, uscito in Giappone il 7 agosto 2026 e destinato anche ai cinema italiani con...",
+        "publishedDate": "2026-12-03T08:10:00.000Z"
       }
     ],
     "aliases": [
