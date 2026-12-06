@@ -9853,13 +9853,21 @@
     "slug": "exit-8",
     "lastSourceDate": "2026-11-25T12:00:00.000Z",
     "theaterReleaseDate": "2026-12-10",
-    "alternativeTitles": [],
+    "alternativeTitles": [
+      "Exit8"
+    ],
     "sources": [
       {
         "url": "https://cinema.icrewplay.com/exit-8-uscita-italia-regole/",
         "title": "Exit 8 al cinema in Italia: uscita, regole e durata",
         "description": "Exit 8 è in programma nei cinema italiani da giovedì 10 dicembre 2026. Nel thriller di Genki Kawamura, un uomo deve trovare l’uscita di un corridoio della metropolitana che si ripete. Le regole sono le stesse...",
         "publishedDate": "2026-11-25T12:00:00.000Z"
+      },
+      {
+        "url": "https://popcorntv.it/cinema/exit8-una-clip-esclusiva-dal-thriller-psicologico-giapponese/",
+        "title": "Exit8, una clip esclusiva dal thriller psicologico giapponese",
+        "description": "PopcornTV propone una clip esclusiva di Exit8, thriller psicologico giapponese diretto da Genki Kawamura. Il film prende ispirazione dall’omonimo videogioco horror uscito nel 2023, diventato un fenomeno...",
+        "publishedDate": "2026-12-06T16:33:43.000Z"
       }
     ],
     "tmdbMovie": {
@@ -9881,7 +9889,10 @@
       "video": false,
       "vote_average": 7,
       "vote_count": 937
-    }
+    },
+    "aliases": [
+      "exit8"
+    ]
   },
   {
     "title": "Fullmetal Alchemist: Brotherhood 15th Anniversary Special Edition",
