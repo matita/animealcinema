@@ -3384,6 +3384,43 @@
     }
   },
   {
+    "title": "La lapide di Jigen Daisuke",
+    "slug": "la-lapide-di-jigen-daisuke",
+    "lastSourceDate": "2026-12-07T17:00:00.000Z",
+    "theaterReleaseDate": "2026-12-15",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://anime.icrewplay.com/lupin-iiird-ordine-cinque-film-bluray/",
+        "title": "Lupin the IIIrd: come guardare i 5 film in ordine e box italiano",
+        "description": "Per guardare Lupin the IIIrd nell’ordine consigliato, inizia da La lapide di Jigen Daisuke, poi passa a Ishikawa Goemon getto di sangue, La bugia di Mine Fujiko, Zenigata e i due Lupin e infine La stirpe...",
+        "publishedDate": "2026-12-07T17:00:00.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/2c72ElZ8UkgwVp2w8TJ1AbIGCO2.jpg",
+      "genre_ids": [
+        16,
+        12,
+        28,
+        80
+      ],
+      "id": 260516,
+      "title": "Lupin the IIIrd - La Lapide di Jigen Daisuke",
+      "original_language": "ja",
+      "original_title": "LUPIN THE IIIRD 次元大介の墓標",
+      "overview": "Lupin e Jigen si infiltrano a Est Doroa per catturare il tesoro segreto Little Comet. Queen Malta, una cantante di Est Doroa, è stata appena assassinata nella vicina Ovest Doroa, scatenando una situazione di forte tensione alla frontiera. Il duo riesce a rubare Little Comet ma durante la loro fuga, un cecchino prende di mira Jigen:  si tratta di Yael Okuzaki, un potente assassino che prepara le tombe per i suoi obiettivi ancora prima di averli uccisi. Si dice che nessun target di Yael Okuzaki sia mai sopravvissuto dopo che l’uomo ne ha preparato la tomba.",
+      "popularity": 2.2282,
+      "poster_path": "/aEqjkQJSIZ4ZbQfL0aHWqR7JqZc.jpg",
+      "release_date": "2014-06-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.344,
+      "vote_count": 154
+    }
+  },
+  {
     "title": "Magic Knight Rayearth",
     "slug": "magic-knight-rayearth",
     "lastSourceDate": "2026-09-25T00:00:00.000Z",
@@ -4408,6 +4445,43 @@
     }
   },
   {
+    "title": "Ishikawa Goemon getto di sangue",
+    "slug": "ishikawa-goemon-getto-di-sangue",
+    "lastSourceDate": "2026-12-07T17:00:00.000Z",
+    "theaterReleaseDate": "2026-12-15",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://anime.icrewplay.com/lupin-iiird-ordine-cinque-film-bluray/",
+        "title": "Lupin the IIIrd: come guardare i 5 film in ordine e box italiano",
+        "description": "Per guardare Lupin the IIIrd nell’ordine consigliato, inizia da La lapide di Jigen Daisuke, poi passa a Ishikawa Goemon getto di sangue, La bugia di Mine Fujiko, Zenigata e i due Lupin e infine La stirpe...",
+        "publishedDate": "2026-12-07T17:00:00.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/pHIF6Uc79qcquP5LEz22yPUpSOc.jpg",
+      "genre_ids": [
+        16,
+        28,
+        80,
+        18
+      ],
+      "id": 456611,
+      "title": "Lupin the IIIrd - Uno schizzo di sangue per Goemon Ishikawa",
+      "original_language": "ja",
+      "original_title": "LUPIN THE IIIRD 血煙の石川五ェ門",
+      "overview": "Nuovo capitolo per il ladro più famoso del mondo. In questo lungometraggio il nostro protagonista è lo spadaccino Goemon e la sua vita nei primi anni in compagnia del ladro Lupin III.",
+      "popularity": 5.7754,
+      "poster_path": "/8FH8gbcaLTJlDVZWDiJME8V5ZdO.jpg",
+      "release_date": "2017-02-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.795,
+      "vote_count": 202
+    }
+  },
+  {
     "title": "Mirai",
     "slug": "mirai",
     "lastSourceDate": "2026-03-31T00:00:00.000Z",
@@ -4927,6 +5001,43 @@
       "video": false,
       "vote_average": 7.997,
       "vote_count": 2481
+    }
+  },
+  {
+    "title": "La bugia di Mine Fujiko",
+    "slug": "la-bugia-di-mine-fujiko",
+    "lastSourceDate": "2026-12-07T17:00:00.000Z",
+    "theaterReleaseDate": "2026-12-15",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://anime.icrewplay.com/lupin-iiird-ordine-cinque-film-bluray/",
+        "title": "Lupin the IIIrd: come guardare i 5 film in ordine e box italiano",
+        "description": "Per guardare Lupin the IIIrd nell’ordine consigliato, inizia da La lapide di Jigen Daisuke, poi passa a Ishikawa Goemon getto di sangue, La bugia di Mine Fujiko, Zenigata e i due Lupin e infine La stirpe...",
+        "publishedDate": "2026-12-07T17:00:00.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/50EWD1FDmTmQnq90iqDuZNLrZQJ.jpg",
+      "genre_ids": [
+        16,
+        80,
+        28,
+        18
+      ],
+      "id": 587870,
+      "title": "Lupin the IIIrd - La menzogna di Fujiko Mine",
+      "original_language": "ja",
+      "original_title": "LUPIN THE IIIRD 峰不二子の嘘",
+      "overview": "In fuga con Gene, un ragazzino a conoscenza di un segreto da cinquecento milioni di dollari, Fujiko è costretta a chiedere aiuto a Lupin e Jigen per evitare che Bincam, un pericolosissimo sicario assoldato da una potente multinazionale per ucciderli, porti a compimento la sua missione.",
+      "popularity": 3.0349,
+      "poster_path": "/jIo3NW7StWsZIKRVUngzifh4fW4.jpg",
+      "release_date": "2019-05-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.147,
+      "vote_count": 109
     }
   },
   {
@@ -9719,7 +9830,7 @@
     "title": "Lupin III – The Movie: La stirpe immortale",
     "slug": "lupin-iii-the-movie-la-stirpe-immortale",
     "lastSourceDate": "2025-07-02T16:18:35.000Z",
-    "theaterReleaseDate": "2025-12-15",
+    "theaterReleaseDate": "2026-12-15",
     "sources": [
       {
         "url": "https://boxofficebiz.it/news/cine-2025-gli-anime-e-horror-ma-non-solo-di-plaion-pictures/",
@@ -9819,7 +9930,8 @@
       "Lupin The IIIRD – The Movie: La Stirpe Immortale",
       "Lupin The IIIRD – La Stirpe Immortale",
       "Immortal Bloodline",
-      "La stirpe immortale"
+      "La stirpe immortale",
+      "The Movie: La stirpe immortale"
     ],
     "aliases": [
       "lupin-the-thirdthe-movie-la-stirpe-immortale",
@@ -9827,7 +9939,8 @@
       "lupin-the-iiird-the-movie-la-stirpe-immortale",
       "lupin-the-iiird-la-stirpe-immortale",
       "immortal-bloodline",
-      "la-stirpe-immortale"
+      "la-stirpe-immortale",
+      "the-movie-la-stirpe-immortale"
     ]
   },
   {
@@ -10230,6 +10343,43 @@
     "aliases": [
       "dan-da-dan-evil-eye"
     ]
+  },
+  {
+    "title": "Zenigata e i due Lupin",
+    "slug": "zenigata-e-i-due-lupin",
+    "lastSourceDate": "2026-12-07T17:00:00.000Z",
+    "theaterReleaseDate": "2026-12-15",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://anime.icrewplay.com/lupin-iiird-ordine-cinque-film-bluray/",
+        "title": "Lupin the IIIrd: come guardare i 5 film in ordine e box italiano",
+        "description": "Per guardare Lupin the IIIrd nell’ordine consigliato, inizia da La lapide di Jigen Daisuke, poi passa a Ishikawa Goemon getto di sangue, La bugia di Mine Fujiko, Zenigata e i due Lupin e infine La stirpe...",
+        "publishedDate": "2026-12-07T17:00:00.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/zzADSiPAr07GVYXLPDpmARw8FlB.jpg",
+      "genre_ids": [
+        16,
+        80,
+        28,
+        12
+      ],
+      "id": 1474048,
+      "title": "Lupin the IIIRD: Zenigata e i due Lupin",
+      "original_language": "ja",
+      "original_title": "LUPIN THE IIIRD 銭形と2人のルパン",
+      "overview": "Un'esplosione devasta un aeroporto remoto nella gelida terra di Roviet. Tutti gli indizi puntano a un solo colpevole: Lupin III. Ma quando l’infallibile ispettore Koichi Zenigata arriva sulla scena, scopre qualcosa di impensabile: ci sono due Lupin... e ognuno sostiene di essere quello vero. Confuso ma determinato, Zenigata si lancia in una caccia all’uomo come mai prima. In un labirinto di inganni, travestimenti e verità ambigue, l’ispettore dovrà affrontare non solo la sua ossessione per Lupin, ma anche il dubbio che forse, questa volta, il ladro non sia davvero il nemico. Chi è il vero Lupin? Chi mente? E chi tira i fili nell’ombra?",
+      "popularity": 1.5319,
+      "poster_path": "/9VTqxhzUJb5g4wwOL3FrIAfgbk0.jpg",
+      "release_date": "2025-06-20",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.9,
+      "vote_count": 25
+    }
   },
   {
     "title": "Ghost – Yoru no Hate",
@@ -10810,7 +10960,8 @@
     "aliases": [
       "langelo-ribelle-dellautostrada",
       "meitantei-conan-highway-no-datenshi"
-    ]
+    ],
+    "lastSourceDate": "2026-12-07T16:33:27.000Z"
   },
   {
     "title": "Tokyo Override",
