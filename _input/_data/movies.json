@@ -5706,6 +5706,12 @@
         "title": "Le nuove uscite: I Swear e i primi due film della saga di Dune arrivano in oltre 220 cinema - Box Office",
         "description": "In attesa delle grandi uscite natalizie e dell’evento rappresentato dall’uscita contemporanea di Avengers: Doomsday, Dune – Parte 3 e il nuovo film di Ferzan Ozpetek, la rassegna delle nuove uscite al cinema...",
         "publishedDate": "2026-12-09T15:29:21.000Z"
+      },
+      {
+        "url": "https://www.likeinamovie.it/2026/12/10/monologo-della-speziale-late-ladys-treasure-film-prime-immagini/",
+        "title": "Il monologo della speziale: The Late Lady's Treasure, le prime immagini: al cinema dal 25 marzo - Like in a Movie",
+        "description": "Una concubina morta da cinque anni, il cui corpo sembra non aver mai subito il passare del tempo. È lei il mistero che Maomao dovrà risolvere nel primo film tratto da Il monologo della speziale, uno degli...",
+        "publishedDate": "2026-12-10T17:07:27.000Z"
       }
     ],
     "tmdbMovie": {
@@ -5739,7 +5745,8 @@
       "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
       "Puella Magi Madoka Magica The Movie: Il risveglio di Walpurgis",
       "Madoka Magica Il risveglio di Walpurgis",
-      "Il risveglio di Walpurgis"
+      "Il risveglio di Walpurgis",
+      "Madoka Magica: Il risveglio di Walpurgis"
     ],
     "theaterEndDate": "2026-12-16",
     "aliases": [
@@ -5750,7 +5757,7 @@
       "madoka-magica-il-risveglio-di-walpurgis",
       "il-risveglio-di-walpurgis"
     ],
-    "lastSourceDate": "2026-12-09T15:29:21.000Z"
+    "lastSourceDate": "2026-12-10T17:07:27.000Z"
   },
   {
     "title": "Il Signore degli Anelli – La guerra dei Rohirrim",
@@ -6224,6 +6231,12 @@
         "title": "Sony 2027: le date di uscita di Spider-Man, Zelda e Narnia",
         "description": "Le Giornate Professionali di Cinema di Sorrento, giunte alla loro 49ª edizione, hanno acceso i riflettori sul listino Sony Pictures Italia per i prossimi mesi, delineando una prima metà del 2027...",
         "publishedDate": "2026-12-07T08:15:05.000Z"
+      },
+      {
+        "url": "https://www.likeinamovie.it/2026/12/10/monologo-della-speziale-late-ladys-treasure-film-prime-immagini/",
+        "title": "Il monologo della speziale: The Late Lady's Treasure, le prime immagini: al cinema dal 25 marzo - Like in a Movie",
+        "description": "Una concubina morta da cinque anni, il cui corpo sembra non aver mai subito il passare del tempo. È lei il mistero che Maomao dovrà risolvere nel primo film tratto da Il monologo della speziale, uno degli...",
+        "publishedDate": "2026-12-10T17:07:27.000Z"
       }
     ],
     "tmdbMovie": {
@@ -6247,7 +6260,7 @@
       "vote_average": 0,
       "vote_count": 0
     },
-    "lastSourceDate": "2026-12-07T08:15:05.000Z"
+    "lastSourceDate": "2026-12-10T17:07:27.000Z"
   },
   {
     "title": "Godzilla Minus Zero",
@@ -11064,10 +11077,12 @@
   {
     "title": "The Late Lady’s Treasure",
     "slug": "the-late-ladys-treasure",
-    "lastSourceDate": "2026-12-09T16:34:19.000Z",
+    "lastSourceDate": "2026-12-10T17:07:27.000Z",
     "theaterReleaseDate": "2027-03-25",
     "alternativeTitles": [
-      "Il Monologo della Speziale: The Late Lady’s Treasure"
+      "Il Monologo della Speziale: The Late Lady’s Treasure",
+      "Il monologo della speziale: The Late Lady’s Treasure",
+      "Il monologo della speziale"
     ],
     "sources": [
       {
@@ -11081,6 +11096,18 @@
         "title": "Il Monologo della Speziale: The Late Lady’s Treasure arriva nei cinema italiani, ecco la data",
         "description": "Crunchyroll e Sony Pictures Entertainment hanno annunciato la data di uscita nei cinema italiani del lungometraggio Il Monologo della Speziale: The Late Lady’s Treasure, primo film tratto dalla celebre serie...",
         "publishedDate": "2026-12-09T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.likeinamovie.it/2026/12/10/monologo-della-speziale-late-ladys-treasure-film-prime-immagini/",
+        "title": "Il monologo della speziale: The Late Lady's Treasure, le prime immagini: al cinema dal 25 marzo - Like in a Movie",
+        "description": "Una concubina morta da cinque anni, il cui corpo sembra non aver mai subito il passare del tempo. È lei il mistero che Maomao dovrà risolvere nel primo film tratto da Il monologo della speziale, uno degli...",
+        "publishedDate": "2026-12-10T17:07:27.000Z"
+      },
+      {
+        "url": "https://anime.everyeye.it/notizie/monologo-speziale-arriva-cinema-italia-data-uscita-916098.html",
+        "title": "Il monologo della speziale arriva al cinema in Italia: finalmente abbiamo la data d'uscita!",
+        "description": "Il nuovo anno segnerà il debutto nei cinema italiani del primo film animato dedicato a Il monologo della speziale. L'annuncio arriva quasi a ridosso dell'uscita in Giappone, fissata per l'11 dicembre 2026, e...",
+        "publishedDate": "2026-12-10T11:11:00.000Z"
       }
     ],
     "tmdbMovie": {
@@ -11105,7 +11132,8 @@
       "vote_count": 0
     },
     "aliases": [
-      "il-monologo-della-speziale-the-late-ladys-treasure"
+      "il-monologo-della-speziale-the-late-ladys-treasure",
+      "il-monologo-della-speziale"
     ]
   },
   {
