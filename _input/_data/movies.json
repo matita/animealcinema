@@ -5712,6 +5712,11 @@
         "title": "Il monologo della speziale: The Late Lady's Treasure, le prime immagini: al cinema dal 25 marzo - Like in a Movie",
         "description": "Una concubina morta da cinque anni, il cui corpo sembra non aver mai subito il passare del tempo. È lei il mistero che Maomao dovrà risolvere nel primo film tratto da Il monologo della speziale, uno degli...",
         "publishedDate": "2026-12-10T17:07:27.000Z"
+      },
+      {
+        "url": "https://www.velvetcinema.it/2026/12/11/madoka-magica-risveglio-walpurgis-cinema/",
+        "title": "Madoka Magica torna al cinema: il Risveglio di Walpurgis dal 10 dicembre | Velvet Cinema",
+        "description": "C’è un appuntamento che i fan dell’animazione giapponese aspettavano da oltre un decennio, e finalmente è arrivato: Puella Magi Madoka Magica the Movie – Il Risveglio di Walpurgis è al cinema in Italia dal 10..."
       }
     ],
     "tmdbMovie": {
@@ -5746,7 +5751,8 @@
       "Puella Magi Madoka Magica The Movie: Il risveglio di Walpurgis",
       "Madoka Magica Il risveglio di Walpurgis",
       "Il risveglio di Walpurgis",
-      "Madoka Magica: Il risveglio di Walpurgis"
+      "Madoka Magica: Il risveglio di Walpurgis",
+      "Puella Magi Madoka Magica the Movie – Il Risveglio di Walpurgis"
     ],
     "theaterEndDate": "2026-12-16",
     "aliases": [
@@ -5756,8 +5762,7 @@
       "puella-magi-madoka-magica-movie-4",
       "madoka-magica-il-risveglio-di-walpurgis",
       "il-risveglio-di-walpurgis"
-    ],
-    "lastSourceDate": "2026-12-10T17:07:27.000Z"
+    ]
   },
   {
     "title": "Il Signore degli Anelli – La guerra dei Rohirrim",
