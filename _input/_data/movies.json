@@ -8871,6 +8871,43 @@
     ]
   },
   {
+    "title": "Tangles – Il filo che ci unisce",
+    "slug": "tangles-il-filo-che-ci-unisce",
+    "lastSourceDate": "2026-12-16T15:15:00.000Z",
+    "theaterReleaseDate": "2027-02-25",
+    "alternativeTitles": [],
+    "sources": [
+      {
+        "url": "https://cinema.icrewplay.com/tangles-il-filo-che-ci-unisce-uscita/",
+        "title": "Tangles: uscita al cinema in Italia e trama del film",
+        "description": "Tangles – Il filo che ci unisce esce nei cinema italiani giovedì 25 febbraio 2027. La data è confermata da I Wonder Pictures, che distribuisce il film in collaborazione con Unipol Biografilm Collection. Il 25...",
+        "publishedDate": "2026-12-16T15:15:00.000Z"
+      }
+    ],
+    "tmdbMovie": {
+      "adult": false,
+      "backdrop_path": "/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+      "genre_ids": [
+        16,
+        18,
+        35,
+        36
+      ],
+      "id": 1316999,
+      "title": "Tangles - Il filo che ci unisce",
+      "original_language": "en",
+      "original_title": "Tangles",
+      "overview": "Sarah vive una frenetica vita da illustratrice e attivista nella San Francisco degli anni Novanta, ma quando sua madre inizia a comportarsi in modo inconsueto si trova costretta a fare ritorno nella piccola città natale da cui era fuggita anni prima. La diagnosi non tarda ad arrivare: la memoria della madre sta svanendo. Tra continui viaggi in aereo, sorelle reticenti, litigi, una promettente nuova storia d’amore, tenerezze ritrovate e fili dei ricordi da tirare, Sarah è convinta di essere l’unica persona che sta prendendo sul serio la situazione. Di fronte a una realtà disorientante, dovrà ritrovare l’equilibrio, imparando ad accettare la bellezza imperfetta della propria famiglia, per diventare la figlia di cui hanno bisogno e la persona che merita di essere.",
+      "popularity": 3.367,
+      "poster_path": "/xHKVQ21ZHUJAkgv3GcXcAFVic6X.jpg",
+      "release_date": "2026-11-27",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6,
+      "vote_count": 1
+    }
+  },
+  {
     "title": "Mononoke - il film 2: le ceneri dell’ira",
     "slug": "mononoke-il-film-2-le-ceneri-dellira",
     "lastSourceDate": "2026-05-22T00:00:00.000Z",
@@ -10643,7 +10680,7 @@
   {
     "title": "Gintama the Movie - Yoshiwara in fiamme",
     "slug": "gintama-the-movie-yoshiwara-in-fiamme",
-    "lastSourceDate": "2026-12-15T18:00:45.000Z",
+    "lastSourceDate": "2026-12-16T12:06:15.000Z",
     "theaterReleaseDate": "2027-01-14",
     "theaterEndDate": "2027-01-20",
     "alternativeTitles": [
@@ -10748,6 +10785,12 @@
         "title": "Gintama the Movie 2026: Yoshiwara in fiamme, svelato il trailer italiano - Thinkmovies",
         "description": "Dynit presenta il trailer italiano di Gintama the Movie 2026: Yoshiwara in fiamme, al cinema dal 14 al 20 gennaio 2027. Dynit ha rilasciato il trailer italiano di Gintama the Movie 2026: Yoshiwara in fiamme,...",
         "publishedDate": "2026-12-15T18:00:45.000Z"
+      },
+      {
+        "url": "https://www.taxidrivers.it/573941/trailers/gintama-the-movie-2026-yoshiwara-in-fiamme-il-trailer-italiano-e-le-date-al-cinema.html",
+        "title": "'Gintama the Movie 2026: Yoshiwara in fiamme': il trailer italiano e le date al cinema - Taxidrivers.it",
+        "description": "Trailers                                ‘Gintama the Movie 2026: Yoshiwara in fiamme’: il trailer italiano e  le date al cinema                                Dal 14 al 27 gennaio 2027 sarà finalmente...",
+        "publishedDate": "2026-12-16T12:06:15.000Z"
       }
     ],
     "tmdbMovie": {
@@ -11200,7 +11243,7 @@
   {
     "title": "The Late Lady’s Treasure",
     "slug": "the-late-ladys-treasure",
-    "lastSourceDate": "2026-12-11T10:59:41.000Z",
+    "lastSourceDate": "2026-12-15T07:43:40.000Z",
     "theaterReleaseDate": "2027-03-25",
     "alternativeTitles": [
       "Il Monologo della Speziale: The Late Lady’s Treasure",
