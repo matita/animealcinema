@@ -2958,41 +2958,6 @@
     "alternativeTitles": []
   },
   {
-    "title": "La Gabbianella e il Gatto",
-    "slug": "la-gabbianella-e-il-gatto",
-    "lastSourceDate": "2026-11-26T08:00:00.000Z",
-    "theaterReleaseDate": "2026-12-04",
-    "alternativeTitles": [],
-    "sources": [
-      {
-        "url": "https://cinema.icrewplay.com/la-prossima-settimana-al-cinema-285/",
-        "title": "La prossima settimana al cinema",
-        "description": "Sono quindici i film che debutteranno la prossima settimana al cinema. Ecco a te tutti i titoli, il cast e la trama per aiutarti a scegliere la pellicola che ti terrà compagnia nel weekend: buona...",
-        "publishedDate": "2026-11-26T08:00:00.000Z"
-      }
-    ],
-    "tmdbMovie": {
-      "adult": false,
-      "backdrop_path": "/nh9IaBoDGFZvnRdd6ghplEQLVv1.jpg",
-      "genre_ids": [
-        10751,
-        16
-      ],
-      "id": 49992,
-      "title": "La gabbianella e il gatto",
-      "original_language": "it",
-      "original_title": "La gabbianella e il gatto",
-      "overview": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
-      "popularity": 1.7776,
-      "poster_path": "/asxZY6vnrbHx3QF5FeaAgUqiXTM.jpg",
-      "release_date": "1998-12-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.645,
-      "vote_count": 650
-    }
-  },
-  {
     "title": "Paprika",
     "slug": "paprika",
     "lastSourceDate": "2025-02-17T07:00:00.000Z",
@@ -3109,41 +3074,6 @@
       "vote_average": 7.509,
       "vote_count": 555
     }
-  },
-  {
-    "title": "Fool Night",
-    "slug": "fool-night",
-    "lastSourceDate": "2026-11-03T15:04:37.000Z",
-    "alternativeTitles": [],
-    "sources": [
-      {
-        "url": "https://nerdpool.it/netflix-le-uscite-di-novembre-2026-in-italia-film-e-serie-in-arrivo/",
-        "title": "Netflix, le uscite di novembre 2026 in Italia: film e serie in arrivo",
-        "description": "Novembre porta su Netflix un catalogo ricco e vario. Ci sono grandi ritorni come Black Doves e L’imperatrice, una nuova serie crime italiana, l’atteso film di Lee Chang-dong e i primi titoli a tem…",
-        "publishedDate": "2026-11-03T15:04:37.000Z"
-      }
-    ],
-    "tmdbMovie": {
-      "adult": false,
-      "backdrop_path": "/viHDt7yHqZYjnzvLbfP8BCWXmdx.jpg",
-      "genre_ids": [
-        35,
-        27
-      ],
-      "id": 74225,
-      "title": "Killer Party",
-      "original_language": "en",
-      "original_title": "Killer Party",
-      "overview": "Una festa studentesca in una casa abbandonata ha esiti macabri perché tra le sue mura sono stati consumati atroci delitti.",
-      "popularity": 3.6101,
-      "poster_path": "/ym1KgAPOfmVYSh31mzK56jytqfT.jpg",
-      "release_date": "1986-05-09",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.1,
-      "vote_count": 67
-    },
-    "theaterReleaseDate": "2026-11-26"
   },
   {
     "title": "Ken il Guerriero",
@@ -10853,44 +10783,6 @@
       "gintama-the-movie-2026-yoshiwara-in-fiamme",
       "gintama-yoshiwara-in-fiamme"
     ]
-  },
-  {
-    "title": "Hexe: Il Regno delle Streghe",
-    "slug": "hexe-il-regno-delle-streghe",
-    "lastSourceDate": "2026-11-19T16:15:00.000Z",
-    "theaterReleaseDate": "2026-11-26",
-    "alternativeTitles": [],
-    "sources": [
-      {
-        "url": "https://cinema.icrewplay.com/hexe-doppiatrici-italiane/",
-        "title": "Hexe, chi sono le doppiatrici italiane e i loro film Disney preferiti",
-        "description": "Le voci italiane di Hexe: Il Regno delle Streghe sono Mariasole Pollio, Claudia Pandolfi e Isabella Ferrari: interpretano rispettivamente Billie Doe, sua madre Alice e la Regina Celeste. Nell’intervista...",
-        "publishedDate": "2026-11-19T16:15:00.000Z"
-      }
-    ],
-    "tmdbMovie": {
-      "adult": false,
-      "backdrop_path": "/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
-      "genre_ids": [
-        12,
-        16,
-        10751,
-        14,
-        35
-      ],
-      "id": 1538497,
-      "title": "Hexe - Il regno delle streghe",
-      "original_language": "en",
-      "original_title": "Hexed",
-      "overview": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-      "popularity": 42.8688,
-      "poster_path": "/v7CwUke6H7LhVHR5VMb1RXUWNp5.jpg",
-      "release_date": "2026-11-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 0,
-      "vote_count": 0
-    }
   },
   {
     "title": "JUJUTSU KAISEN: Esecuzione",

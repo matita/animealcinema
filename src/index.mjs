@@ -133,7 +133,7 @@ async function extractAnimeMovies(link, pubDate) {
 }
 
 // Slugs of titles that are not Japanese anime and must never be added
-const EXCLUDED_SLUGS = ['i-racconti-del-giardino-incantato'];
+const EXCLUDED_SLUGS = ['i-racconti-del-giardino-incantato', 'fool-night', 'hexe-il-regno-delle-streghe', 'la-gabbianella-e-il-gatto'];
 
 function processMovie(movie, fromArticle, existingMovies) {
   const movieSlug = slug(movie.title);
