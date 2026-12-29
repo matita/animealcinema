@@ -10572,7 +10572,8 @@
     "theaterEndDate": "2027-02-17",
     "alternativeTitles": [
       "Made in Abyss the Movie – Awakening Mystery",
-      "Made in Abyss the Movie - Awakening Mystery"
+      "Made in Abyss the Movie - Awakening Mystery",
+      "Made in Abyss: Awakening Mystery"
     ],
     "sources": [
       {
@@ -10633,6 +10634,12 @@
         "title": "Made in Abyss the Movie - Awakening Mystery arriverà nei cinema italiani dall'11 al 17 febbraio 2027",
         "description": "Dynit distribuirà il film anime in Italia.                                                            Aggiornato:: Martedì 29 Dicembre 2026...",
         "publishedDate": "2026-12-29T08:30:27.000Z"
+      },
+      {
+        "url": "https://www.justnerd.it/made-in-abyss-awakening-mystery-cinema-italia-card/",
+        "title": "Made in Abyss: Awakening Mystery arriva al cinema a febbraio con card esclusive in regalo - Justnerd.it",
+        "description": "È tempo di preparare nuovamente corde, zaini e una buona dose di coraggio: Riko e i suoi compagni stanno per tornare sul grande schermo. Dynit ha infatti confermato che Made in Abyss: Awakening Mystery, il...",
+        "publishedDate": "2026-12-29T17:49:29.000Z"
       }
     ],
     "tmdbMovie": {
@@ -10656,7 +10663,10 @@
       "video": false,
       "vote_average": 0,
       "vote_count": 0
-    }
+    },
+    "aliases": [
+      "made-in-abyss-awakening-mystery"
+    ]
   },
   {
     "title": "Gintama the Movie - Yoshiwara in fiamme",
